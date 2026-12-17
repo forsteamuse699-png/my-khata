@@ -29,6 +29,6 @@ private fun today(): String =
 
 class DB(ctx: Context) : SQLiteOpenHelper(ctx, "mykhata.db", null, 2) {
     override fun onCreate(db: SQLiteDatabase) {
-        db.execSQL("""CREATE TABLE tx(
-            id INTEGER PRIMARY KEY AUTOINCREMENT,
-            title TEXT, person TEXT, category TEXT, kind TEXT,
+        db.execSQL(
+            "CREATE TABLE tx (" +
+                "id INTEGER PRIMARY KEY AUTOINCREMENT, " +
